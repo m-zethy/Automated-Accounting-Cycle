@@ -4,7 +4,7 @@ A spreadsheet that completes the accounting cycle from journal entries to the po
 
 It is made entirely with formulas, data validation and conditional formatting. There are no scripts or macros.
 
-**[Make your own copy of the template](https://docs.google.com/spreadsheets/d/1WrfynXtyctHuOweRq7Uuel937d11t1xzO-KGWj2EtPQ/edit?usp=sharing)** (Ver. 0.2, beta)
+**[Make your own copy of the template](https://docs.google.com/spreadsheets/d/1WrfynXtyctHuOweRq7Uuel937d11t1xzO-KGWj2EtPQ/copy)** (Ver. 0.2, beta)
 
 > **For learning only.** This was made to help accounting students check their activities. It is not meant for keeping the books of a real business.
 
